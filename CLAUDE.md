@@ -61,9 +61,9 @@ src/
 
 I tick these off as I go, so check here to see where I'm up to.
 
-- [ ] 1. Clean slate: tag `v1-legacy`, remove old components, check dev and build, commit
-- [ ] 2. Design tokens in `globals.css` (colours, fonts)
-- [ ] 3. `Section` wrapper and empty sections in `page.tsx`
+- [Done] 1. Clean slate: tag `v1-legacy`, remove old components, check dev and build, commit
+- [Done] 2. Design tokens in `globals.css` (colours, fonts)
+- [Done] 3. `Section` wrapper and empty sections in `page.tsx`
 - [ ] 4. Deploy to Vercel
 - [ ] 5. Navbar
 - [ ] 6. Hero
