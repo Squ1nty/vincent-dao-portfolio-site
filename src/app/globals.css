@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root{
+  font-weight: 400;
+}
+
+@theme {
+  --color-*: initial;
+  --color-background: #E6E6E6;
+  --color-foreground: #404E3B;
+  --color-secondary: #4F625E; /* Use on background only, outside that create visual hierarchy through fs and fw */
+  --color-surface: #BAC8B1;
+  --color-accent: #7B9669;
+  --color-muted: #6C8480;
+}
+
+@theme inline{
+  --font-zen: var(--font-zen-kaku-gothic-new), sans-serif;
+}
