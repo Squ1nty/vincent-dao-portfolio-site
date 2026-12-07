@@ -5,7 +5,7 @@ import Contact from "@/components/sections/Contact";
 
 export default function Home() {
   return (
-    <main className="w-full py-8 px-4 flex flex-col items-center gap-8">
+    <main className="w-full">
       <Hero />
       <About />
       <Projects />
