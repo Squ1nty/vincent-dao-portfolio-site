@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className='h-svh w-full antialiased'>
-      <body className={`h-svh w-full bg-background text-foreground font-zen ${zen.variable}`}>{children}</body>
+    <html lang="en" className='w-full antialiased'>
+      <body className={`w-full bg-background text-foreground font-zen ${zen.variable}`}>{children}</body>
     </html>
   );
 }
